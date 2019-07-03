@@ -7,7 +7,7 @@ Here are some design notes I've made. These need refinement!
 3. I want to be able to record ip addresses associated with known bad activity. Here should be stored in a database along with relevant metadata like when it was added, by who (or what process), why, and enrichment Information like autonomous system info
 4. I want canary account triggers to automatically add source ips to the bad ip dataset. 
 5. I want to record user accounts which have been compromised in a database, including metadata like when, method of access, suspected cause (if known).
-6. I want to monitor usage of co promised user account ts to detect any potential anomalies which might indicate recompromise
+6. I want to monitor usage of compromised user account ts to detect any potential anomalies which might indicate recompromise
 7. I want to be able to run reports to summarise canary account activity over a time period
 8. I want to be able to run a report to summarise and analyse bad up account activity over a period
 9. I want to be able to run a report to 
@@ -22,7 +22,7 @@ Here are some design notes I've made. These need refinement!
 
 ## Key requirements
 
-1. Simple to deploy
+1. Simple to deploy (target users are analysts, not engineers)
 2. Python with minimal dependencies
 
     a. File system based data store if practical, like SQLite so additional applications aren’t required
