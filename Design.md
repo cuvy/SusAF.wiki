@@ -24,8 +24,10 @@ Here are some design notes I've made. These need refinement!
 
 1. Simple to deploy
 2. Python with minimal dependencies
+
     a. File system based data store if practical, like SQLite so additional applications aren’t required
     b. If that isn’t practical, commodity data store like MySQL is preferred over MISP due to ease of install
+
 3. Ability to interface to threat intel platforms (like MISP) to share indicators
 4. Ability to be easily configured to use different data stores (eg sqlite, flat files, mysql database)
 5. Ability to interface to different systems for monitoring auth logs (and other log sources) (eg elastic search, splunk, grep logs on disk)
