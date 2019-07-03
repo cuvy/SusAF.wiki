@@ -1,6 +1,7 @@
 Here are some design notes I've made. These need refinement!
 
-Stories
+## Stories
+
 1. I want to be able to generate a canary account (non-existent. It plausible looking user account) for submission to a phishing site (or seeded somewhere). This is to be stored in a database along with information about when it was generated, who generated it, and where it was put.
 2. I want a process which continually monitors authentication records for any attempts to authenticate with canary credentials. Any attempts should be logged for later analysis. An alert should be generated, as this is a very high confidence event. ** triggering of a canary itself isn’t an alert though
 3. I want to be able to record ip addresses associated with known bad activity. Here should be stored in a database along with relevant metadata like when it was added, by who (or what process), why, and enrichment Information like autonomous system info
@@ -19,9 +20,8 @@ Stories
 16. I want auth canary triggers to be summarised so I’m not spammed with alerts that aren’t actually actionable
 17. When a bad ip is added because of an auth canary trigger, I want a summary of any other activity from that up for the last 48 hours. Any successful auths should generate an alert
 
-
-
 ## Key requirements
+
 1. Simple to deploy
 2. Python with minimal dependencies
     a. File system based data store if practical, like SQLite so additional applications aren’t required
